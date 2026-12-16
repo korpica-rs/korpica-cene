@@ -1,0 +1,3010 @@
+{
+ "pil_file": {
+  "lidl": {
+   "barkod": "4056489089308",
+   "naziv_u_cenovniku": "Pileći file MK18 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Pileći file 500g"
+  },
+  "maxi": {
+   "barkod": "8600197386790",
+   "naziv_u_cenovniku": "Pileci file 480 gr Sveze M",
+   "format": "Maxi",
+   "pakovanje": 480,
+   "opis": "480 g",
+   "naziv": "Pileći file 480g Sveže meso"
+  },
+  "idea": {
+   "barkod": "2502510872019",
+   "naziv_u_cenovniku": "PILEĆI FILE RFZ M",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Pileći file, 829,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "2502510872019",
+   "naziv_u_cenovniku": "PILEĆI FILE RFZ M",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Pileći file, 829,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "pil_batak": {
+  "maxi": {
+   "barkod": "8600197386783",
+   "naziv_u_cenovniku": "Pileci batak i karabatak 540gr Sveze M",
+   "format": "Maxi",
+   "pakovanje": 540,
+   "opis": "540 g",
+   "naziv": "Pileći batak i karabatak 540g"
+  },
+  "idea": {
+   "barkod": "2502510872002",
+   "naziv_u_cenovniku": "PILEĆI BATAK I KARABATAK RFZ M",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Pileći batak i karabatak, 419,99 din/kg",
+   "na_meru": true
+  },
+  "lidl": {
+   "barkod": "4056489274544",
+   "naziv_u_cenovniku": "Pileći batak MK18 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Pileći batak 500g"
+  },
+  "roda": {
+   "barkod": "2502510872002",
+   "naziv_u_cenovniku": "PILEĆI BATAK I KARABATAK RFZ M",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Pileći batak i karabatak, 419,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "mlev": {
+  "lidl": {
+   "barkod": "0000020967550",
+   "naziv_u_cenovniku": "Juneće mleveno meso MK24 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Juneće mleveno meso 500g"
+  },
+  "maxi": {
+   "barkod": "8600197372878",
+   "naziv_u_cenovniku": "Curece mleveno meso 500g Sveze M",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Ćureće mleveno meso 500g (Maxi nema junećeg)"
+  },
+  "idea": {
+   "barkod": "8605002347812",
+   "naziv_u_cenovniku": "MEŠANO MESO USITNJ 400G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Mešano mleveno meso 400g (nema čistog junećeg)"
+  },
+  "roda": {
+   "barkod": "8605002347812",
+   "naziv_u_cenovniku": "MEŠANO MESO USITNJ 400G K PLUS",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Mešano mleveno meso 400g (nema čistog junećeg)"
+  }
+ },
+ "svinj": {
+  "maxi": {
+   "barkod": "8606109186878",
+   "naziv_u_cenovniku": "Svinjski but b/k snicla 510g",
+   "format": "Maxi",
+   "pakovanje": 510,
+   "opis": "510 g",
+   "naziv": "Svinjski but bez kosti 510g"
+  },
+  "idea": {
+   "barkod": "8605002347720",
+   "naziv_u_cenovniku": "SV MESO ZA GULAŠ 400G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Svinjsko meso za gulaš 400g"
+  },
+  "lidl": {
+   "barkod": "0000020967369",
+   "naziv_u_cenovniku": "Svinjski gulaš od plećke MK24 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Svinjski gulaš od plećke 500g"
+  },
+  "roda": {
+   "barkod": "8605002347720",
+   "naziv_u_cenovniku": "SV MESO ZA GULAŠ 400G K PLUS",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Svinjsko meso za gulaš 400g"
+  }
+ },
+ "kob": {
+  "lidl": {
+   "barkod": "8606019777906",
+   "naziv_u_cenovniku": "Domaća kobasica MK20 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Domaća kobasica 500g"
+  },
+  "maxi": {
+   "barkod": "8600012503975",
+   "naziv_u_cenovniku": "Domaca kobasica Carnex 310g",
+   "format": "Maxi",
+   "pakovanje": 310,
+   "opis": "310 g",
+   "naziv": "Domaća kobasica Carnex 310g"
+  },
+  "idea": {
+   "barkod": "8600012503975",
+   "naziv_u_cenovniku": "KOBASICA DOMAĆA 310G CARNEX",
+   "format": "IDEA",
+   "pakovanje": 310,
+   "opis": "310 g",
+   "naziv": "Domaća kobasica Carnex 310g"
+  },
+  "roda": {
+   "barkod": "8600012503975",
+   "naziv_u_cenovniku": "KOBASICA DOMAĆA 310G CARNEX",
+   "format": "RODA",
+   "pakovanje": 310,
+   "opis": "310 g",
+   "naziv": "Domaća kobasica Carnex 310g"
+  }
+ },
+ "oslic": {
+  "lidl": {
+   "barkod": "4335619186866",
+   "naziv_u_cenovniku": "Filet oslića MK10 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Filet oslića 500g"
+  },
+  "maxi": {
+   "barkod": "8606017433736",
+   "naziv_u_cenovniku": "Smrz.oslic filet 400g Frikom",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Oslić filet Frikom 400g"
+  },
+  "idea": {
+   "barkod": "8605028604845",
+   "naziv_u_cenovniku": "OSLIĆ FILETI 500G OCEAN",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Oslić fileti 500g"
+  },
+  "roda": {
+   "barkod": "8605028604845",
+   "naziv_u_cenovniku": "OSLIĆ FILETI 500G OCEAN",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Oslić fileti 500g"
+  }
+ },
+ "tuna": {
+  "lidl": {
+   "barkod": "4056489799290",
+   "naziv_u_cenovniku": "Tunjevina komadi u sunc. ulju MK48 145g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 145,
+   "opis": "145 g",
+   "naziv": "Tunjevina u suncokretovom ulju 145g"
+  },
+  "maxi": {
+   "barkod": "8600197254761",
+   "naziv_u_cenovniku": "Tunjevina komadi u bilj.ulju Maxi 160g",
+   "format": "Maxi",
+   "pakovanje": 160,
+   "opis": "160 g",
+   "naziv": "Tunjevina u biljnom ulju Maxi 160g"
+  },
+  "idea": {
+   "barkod": "8606107448183",
+   "naziv_u_cenovniku": "TUNJEVINA SOLE DI MARE KOMADI 160G",
+   "format": "IDEA",
+   "pakovanje": 160,
+   "opis": "160 g",
+   "naziv": "Tunjevina komadi 160g"
+  },
+  "roda": {
+   "barkod": "8606107448183",
+   "naziv_u_cenovniku": "TUNJEVINA SOLE DI MARE KOMADI 160G",
+   "format": "RODA",
+   "pakovanje": 160,
+   "opis": "160 g",
+   "naziv": "Tunjevina komadi 160g"
+  }
+ },
+ "jaja": {
+  "lidl": {
+   "barkod": "4056489735069",
+   "naziv_u_cenovniku": "Jaja iz podnog uzgoja M 10/1 MK20 10kom.",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 10,
+   "opis": "10 kom",
+   "naziv": "Jaja iz podnog uzgoja M 10/1"
+  },
+  "maxi": {
+   "barkod": "8600197486506",
+   "naziv_u_cenovniku": "Jaja iz podnog uzgoja Maxi 10/1 M",
+   "format": "Maxi",
+   "pakovanje": 10,
+   "opis": "10 kom",
+   "naziv": "Jaja iz podnog uzgoja Maxi M 10/1"
+  },
+  "idea": {
+   "barkod": "8605028620241",
+   "naziv_u_cenovniku": "JAJA M 10/1 PODNI UZGOJ K PLUS",
+   "format": "IDEA",
+   "pakovanje": 10,
+   "opis": "10 kom",
+   "naziv": "Jaja M 10/1 podni uzgoj"
+  },
+  "roda": {
+   "barkod": "8605028620241",
+   "naziv_u_cenovniku": "JAJA M 10/1 PODNI UZGOJ K PLUS",
+   "format": "RODA",
+   "pakovanje": 10,
+   "opis": "10 kom",
+   "naziv": "Jaja M 10/1 podni uzgoj"
+  }
+ },
+ "mleko": {
+  "lidl": {
+   "barkod": "4056489509417",
+   "naziv_u_cenovniku": "Sveže mleko 2,8% 1l MK6 1l",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 l",
+   "naziv": "Sveže mleko 2,8% 1l"
+  },
+  "maxi": {
+   "barkod": "8606108254004",
+   "naziv_u_cenovniku": "Dr Milk pasterizovano mleko 2.8%Mm 1l",
+   "format": "Maxi",
+   "pakovanje": 1000,
+   "opis": "1 l",
+   "naziv": "Dr Milk mleko 2,8% 1l"
+  },
+  "idea": {
+   "barkod": "8606104395015",
+   "naziv_u_cenovniku": "MLEKO SVEŽE 2,8%MM 1L PVC MILK HOUS",
+   "format": "IDEA",
+   "pakovanje": 1000,
+   "opis": "1 l",
+   "naziv": "Sveže mleko 2,8% 1l"
+  },
+  "roda": {
+   "barkod": "8606104395015",
+   "naziv_u_cenovniku": "MLEKO SVEŽE 2,8%MM 1L PVC MILK HOUS",
+   "format": "RODA",
+   "pakovanje": 1000,
+   "opis": "1 l",
+   "naziv": "Sveže mleko 2,8% 1l"
+  }
+ },
+ "pavlaka": {
+  "lidl": {
+   "barkod": "4056489734451",
+   "naziv_u_cenovniku": "Kisela pavlaka 12% MK12 400g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Kisela pavlaka 12% 400g"
+  },
+  "maxi": {
+   "barkod": "8600197473308",
+   "naziv_u_cenovniku": "Kisela pavlaka 12% mm Maxi 400g",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Kisela pavlaka 12% Maxi 400g"
+  },
+  "idea": {
+   "barkod": "8605028617425",
+   "naziv_u_cenovniku": "PAVLAKA 12%MM 400G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Kisela pavlaka 12% 400g"
+  },
+  "roda": {
+   "barkod": "8605028617425",
+   "naziv_u_cenovniku": "PAVLAKA 12%MM 400G K PLUS",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Kisela pavlaka 12% 400g"
+  }
+ },
+ "sir": {
+  "lidl": {
+   "barkod": "0000020965310",
+   "naziv_u_cenovniku": "Mladi sir 500g MK6 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Mladi sir 500g"
+  },
+  "maxi": {
+   "barkod": "8600742012099",
+   "naziv_u_cenovniku": "Sir mladi Mlekara Sabac 450g",
+   "format": "Maxi",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Mladi sir Mlekara Šabac 450g"
+  },
+  "idea": {
+   "barkod": "8605002344248",
+   "naziv_u_cenovniku": "SIR BELI ARETOS 500G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Beli sir Aretos 500g"
+  },
+  "roda": {
+   "barkod": "8605002344248",
+   "naziv_u_cenovniku": "SIR BELI ARETOS 500G K PLUS",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Beli sir Aretos 500g"
+  }
+ },
+ "kack": {
+  "lidl": {
+   "barkod": "0000020966645",
+   "naziv_u_cenovniku": "Kačkavalj 45% MK14 450g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Kačkavalj 45% 450g"
+  },
+  "maxi": {
+   "barkod": "8600197493405",
+   "naziv_u_cenovniku": "Kackavalj Krstas 45% m.m.Maxi 400g",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Kačkavalj Krstaš 45% 400g"
+  },
+  "idea": {
+   "barkod": "8606109506713",
+   "naziv_u_cenovniku": "SIR KAČKAVALJ ZLATIBOR KRSTAŠ 400G",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Kačkavalj Zlatibor krstaš 400g"
+  },
+  "roda": {
+   "barkod": "8606109506713",
+   "naziv_u_cenovniku": "SIR KAČKAVALJ ZLATIBOR KRSTAŠ 400G",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Kačkavalj Zlatibor krstaš 400g"
+  }
+ },
+ "pasulj": {
+  "lidl": {
+   "barkod": "4056489507963",
+   "naziv_u_cenovniku": "Beli pasulj - Tetovac MK8 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Beli pasulj tetovac 1kg"
+  },
+  "maxi": {
+   "barkod": "8600197427134",
+   "naziv_u_cenovniku": "Beli pasulj  Maxi  500g",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Beli pasulj Maxi 500g"
+  },
+  "idea": {
+   "barkod": "3838900957004",
+   "naziv_u_cenovniku": "PASULJ BELI 500G GG",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Beli pasulj 500g"
+  },
+  "roda": {
+   "barkod": "3838900957004",
+   "naziv_u_cenovniku": "PASULJ BELI 500G GG",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Beli pasulj 500g"
+  }
+ },
+ "socivo": {
+  "lidl": {
+   "barkod": "4335619187115",
+   "naziv_u_cenovniku": "Sočivo MK15 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Sočivo 500g"
+  },
+  "maxi": {
+   "barkod": "5949065041922",
+   "naziv_u_cenovniku": "Socivo Gustona 500g",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Sočivo Gustona 500g"
+  },
+  "idea": {
+   "barkod": "3838900842850",
+   "naziv_u_cenovniku": "SOČIVO 400G GARDEN GOOD",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Sočivo 400g"
+  },
+  "roda": {
+   "barkod": "3838900842850",
+   "naziv_u_cenovniku": "SOČIVO 400G GARDEN GOOD",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Sočivo 400g"
+  }
+ },
+ "pirinac": {
+  "lidl": {
+   "barkod": "0000020189921",
+   "naziv_u_cenovniku": "Pirinač dugog zrna MK10 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Pirinač dugog zrna 1kg"
+  },
+  "maxi": {
+   "barkod": "5949065041823",
+   "naziv_u_cenovniku": "Pirinac dugo zrno Nychaki WM 1kg",
+   "format": "Maxi",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Pirinač dugo zrno 1kg"
+  },
+  "idea": {
+   "barkod": "8605002329108",
+   "naziv_u_cenovniku": "PIRINAČ K PLUS DUGO ZRNO 1KG",
+   "format": "IDEA",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Pirinač dugo zrno 1kg"
+  },
+  "roda": {
+   "barkod": "8605002329108",
+   "naziv_u_cenovniku": "PIRINAČ K PLUS DUGO ZRNO 1KG",
+   "format": "RODA",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Pirinač dugo zrno 1kg"
+  }
+ },
+ "testen": {
+  "lidl": {
+   "barkod": "4013159604599",
+   "naziv_u_cenovniku": "Durum Špagete MK24 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Durum špagete 500g"
+  },
+  "maxi": {
+   "barkod": "5202336146680",
+   "naziv_u_cenovniku": "Spagete World's market 500g",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Špagete World's market 500g"
+  },
+  "idea": {
+   "barkod": "8605028618019",
+   "naziv_u_cenovniku": "TESTENINA ŠPAGETE 400G GRANO DORO",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Špagete 400g"
+  },
+  "roda": {
+   "barkod": "8605028618019",
+   "naziv_u_cenovniku": "TESTENINA ŠPAGETE 400G GRANO DORO",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Špagete 400g"
+  }
+ },
+ "kuk": {
+  "lidl": {
+   "barkod": "4056489275633",
+   "naziv_u_cenovniku": "Kukuruzno brašno MK10 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Kukuruzno brašno 500g"
+  },
+  "maxi": {
+   "barkod": "8600197474152",
+   "naziv_u_cenovniku": "Palenta Maxi 500g",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Palenta Maxi 500g"
+  },
+  "idea": {
+   "barkod": "8605002332283",
+   "naziv_u_cenovniku": "PALENTA K PLUS 450G",
+   "format": "IDEA",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Palenta 450g"
+  },
+  "roda": {
+   "barkod": "8605002332283",
+   "naziv_u_cenovniku": "PALENTA K PLUS 450G",
+   "format": "RODA",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Palenta 450g"
+  }
+ },
+ "ulje": {
+  "lidl": {
+   "barkod": "0000020966508",
+   "naziv_u_cenovniku": "Suncokretovo ulje MK15 1l",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 l",
+   "naziv": "Suncokretovo ulje 1l"
+  },
+  "maxi": {
+   "barkod": "8600197359480",
+   "naziv_u_cenovniku": "Ulje suncokretovo Maxi 1l",
+   "format": "Maxi",
+   "pakovanje": 1000,
+   "opis": "1 l",
+   "naziv": "Suncokretovo ulje Maxi 1l"
+  },
+  "idea": {
+   "barkod": "3850334432575",
+   "naziv_u_cenovniku": "ULJE SUNCOKRET RIAL 1L",
+   "format": "IDEA",
+   "pakovanje": 1000,
+   "opis": "1 l",
+   "naziv": "Suncokretovo ulje 1l"
+  },
+  "roda": {
+   "barkod": "3850334432575",
+   "naziv_u_cenovniku": "ULJE SUNCOKRET RIAL 1L",
+   "format": "RODA",
+   "pakovanje": 1000,
+   "opis": "1 l",
+   "naziv": "Suncokretovo ulje 1l"
+  }
+ },
+ "kore": {
+  "lidl": {
+   "barkod": "0000020966515",
+   "naziv_u_cenovniku": "Kore za pitu MK20 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Kore za pitu 500g"
+  },
+  "maxi": {
+   "barkod": "8600197111217",
+   "naziv_u_cenovniku": "Kore za pitu i gibanicu Maxi 500g",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Kore za pitu i gibanicu Maxi 500g"
+  },
+  "idea": {
+   "barkod": "8605002336755",
+   "naziv_u_cenovniku": "KORE ZA PITU I GIBANICU 500G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Kore za pitu i gibanicu 500g"
+  },
+  "roda": {
+   "barkod": "8605002336755",
+   "naziv_u_cenovniku": "KORE ZA PITU I GIBANICU 500G K PLUS",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Kore za pitu i gibanicu 500g"
+  }
+ },
+ "krom": {
+  "lidl": {
+   "barkod": "8606107493008",
+   "naziv_u_cenovniku": "Krompir beli, 2kg 2kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 2000,
+   "opis": "2 kg",
+   "naziv": "Krompir beli 2kg"
+  },
+  "maxi": {
+   "barkod": "8606112083102",
+   "naziv_u_cenovniku": "Krompir domaci 2.5kg",
+   "format": "Maxi",
+   "pakovanje": 2500,
+   "opis": "2,5 kg",
+   "naziv": "Krompir domaći 2,5kg"
+  },
+  "idea": {
+   "barkod": "0000124104406",
+   "naziv_u_cenovniku": "KROMPIR BELI",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Krompir beli, 99,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000124104406",
+   "naziv_u_cenovniku": "KROMPIR BELI",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Krompir beli, 99,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "luk": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Luk crni, rinfuz 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Crni luk, 59,99 din/kg",
+   "na_meru": true
+  },
+  "maxi": {
+   "barkod": "0000002808402",
+   "naziv_u_cenovniku": "Luk crni domaci",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Crni luk domaći, 59,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000124104507",
+   "naziv_u_cenovniku": "LUK CRNI",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Crni luk, 69,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000124104507",
+   "naziv_u_cenovniku": "LUK CRNI",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Crni luk, 69,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "bluk": {
+  "lidl": {
+   "barkod": "0000020253462",
+   "naziv_u_cenovniku": "Beli luk, 250g 250g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 250,
+   "opis": "250 g",
+   "naziv": "Beli luk 250g"
+  },
+  "maxi": {
+   "barkod": "8600947091967",
+   "naziv_u_cenovniku": "Beli luk 25g",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Beli luk, 143,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000124104521",
+   "naziv_u_cenovniku": "LUK BELI 250G",
+   "format": "IDEA",
+   "pakovanje": 250,
+   "opis": "250 g",
+   "naziv": "Beli luk 250g"
+  },
+  "roda": {
+   "barkod": "0000124104521",
+   "naziv_u_cenovniku": "LUK BELI 250G",
+   "format": "RODA",
+   "pakovanje": 250,
+   "opis": "250 g",
+   "naziv": "Beli luk 250g"
+  }
+ },
+ "sarg": {
+  "lidl": {
+   "barkod": "0000020239015",
+   "naziv_u_cenovniku": "Šargarepa, 1kg pakovanje 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Šargarepa 1kg"
+  },
+  "maxi": {
+   "barkod": "0000002820628",
+   "naziv_u_cenovniku": "Sargarepa domaca",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Šargarepa domaća, 89,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000123100880",
+   "naziv_u_cenovniku": "ŠARGAREPA",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Šargarepa, 89,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000123100880",
+   "naziv_u_cenovniku": "ŠARGAREPA",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Šargarepa, 89,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "pap": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Paprika babura, rinfuz 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Paprika babura, 249,99 din/kg",
+   "na_meru": true
+  },
+  "maxi": {
+   "barkod": "0000002810695",
+   "naziv_u_cenovniku": "Paprika Babura crvena",
+   "format": "Maxi Online",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Paprika babura crvena, 429,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000121098304",
+   "naziv_u_cenovniku": "PAPRIKA BABURA",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Paprika babura, 249,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000121098304",
+   "naziv_u_cenovniku": "PAPRIKA BABURA",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Paprika babura, 249,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "para": {
+  "lidl": {
+   "barkod": "0000020242107",
+   "naziv_u_cenovniku": "Paradajz, 1kg 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Paradajz 1kg"
+  },
+  "maxi": {
+   "barkod": "0000002820622",
+   "naziv_u_cenovniku": "Paradajz",
+   "format": "Maxi Online",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Paradajz, 299,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000121098346",
+   "naziv_u_cenovniku": "PARADAJZ DOMAĆI",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Paradajz domaći, 179,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000121098346",
+   "naziv_u_cenovniku": "PARADAJZ DOMAĆI",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Paradajz domaći, 179,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "kkup": {
+  "lidl": {
+   "barkod": "2701392000000",
+   "naziv_u_cenovniku": "Kiseli kupus glavica cca 1,5kg MK10 ca. 1,5kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1500,
+   "opis": "1,5 kg",
+   "naziv": "Kiseli kupus glavica ~1,5kg"
+  },
+  "maxi": {
+   "barkod": "8600197423921",
+   "naziv_u_cenovniku": "Kiseli kupus ribanac  700g",
+   "format": "Maxi",
+   "pakovanje": 700,
+   "opis": "700 g",
+   "naziv": "Kiseli kupus ribanac 700g"
+  },
+  "idea": {
+   "barkod": "8606107428741",
+   "naziv_u_cenovniku": "KUPUS KISELI GLAVICA UMK",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Kiseli kupus glavica, 199,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "8606107428741",
+   "naziv_u_cenovniku": "KUPUS KISELI GLAVICA UMK",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Kiseli kupus glavica, 199,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "kup": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Domaći kupus, rinfuz 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Domaći kupus, 79,99 din/kg",
+   "na_meru": true
+  },
+  "maxi": {
+   "barkod": "0000002822924",
+   "naziv_u_cenovniku": "Kupus",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Kupus, 79,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000122089626",
+   "naziv_u_cenovniku": "KUPUS",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Kupus, 79,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000122089626",
+   "naziv_u_cenovniku": "KUPUS",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Kupus, 79,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "tik": {
+  "maxi": {
+   "barkod": "0000002806984",
+   "naziv_u_cenovniku": "Tikvice zelene",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Tikvice zelene, 249,99 din/kg",
+   "na_meru": true
+  },
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Tikvica zelena, rinfuz 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Tikvice zelene, 249,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000125000011",
+   "naziv_u_cenovniku": "TIKVICA ZELENA",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Tikvice zelene, 299,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000125000011",
+   "naziv_u_cenovniku": "TIKVICA ZELENA",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Tikvice zelene, 299,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "pec": {
+  "lidl": {
+   "barkod": "8606105982016",
+   "naziv_u_cenovniku": "Šampinjoni, 400g 400g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Šampinjoni 400g"
+  },
+  "maxi": {
+   "barkod": "2401000100703",
+   "naziv_u_cenovniku": "Sampinjoni domaci 400g",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Šampinjoni domaći 400g"
+  },
+  "idea": {
+   "barkod": "0000126000026",
+   "naziv_u_cenovniku": "ŠAMPINJONI BELI 400G UMK",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Šampinjoni beli 400g"
+  },
+  "roda": {
+   "barkod": "0000126000026",
+   "naziv_u_cenovniku": "ŠAMPINJONI BELI 400G UMK",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Šampinjoni beli 400g"
+  }
+ },
+ "span": {
+  "lidl": {
+   "barkod": "4056489196525",
+   "naziv_u_cenovniku": "Spanać, pasiran MK24 450g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Spanać pasiran, smrznut 450g"
+  },
+  "maxi": {
+   "barkod": "8600197493153",
+   "naziv_u_cenovniku": "Smrz. spanac Gustona 450g",
+   "format": "Maxi",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Smrznuti spanać Gustona 450g"
+  },
+  "idea": {
+   "barkod": "3838900844182",
+   "naziv_u_cenovniku": "SPANAĆ U BRIKETIMA 450G GARDEN GOOD",
+   "format": "IDEA",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Spanać u briketima 450g"
+  },
+  "roda": {
+   "barkod": "3838900844182",
+   "naziv_u_cenovniku": "SPANAĆ U BRIKETIMA 450G GARDEN GOOD",
+   "format": "RODA",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Spanać u briketima 450g"
+  }
+ },
+ "grasak": {
+  "lidl": {
+   "barkod": "0000020967680",
+   "naziv_u_cenovniku": "Smrznuti grašak MK20 450g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Smrznuti grašak 450g"
+  },
+  "maxi": {
+   "barkod": "8600197472745",
+   "naziv_u_cenovniku": "Smrznuti grasak Gustona 450g",
+   "format": "Maxi",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Smrznuti grašak Gustona 450g"
+  },
+  "idea": {
+   "barkod": "3838900835241",
+   "naziv_u_cenovniku": "GRAŠAK 450G GARDEN GOOD",
+   "format": "IDEA",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Grašak 450g"
+  },
+  "roda": {
+   "barkod": "3838900835241",
+   "naziv_u_cenovniku": "GRAŠAK 450G GARDEN GOOD",
+   "format": "RODA",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Grašak 450g"
+  }
+ },
+ "pelat": {
+  "lidl": {
+   "barkod": "4335619324510",
+   "naziv_u_cenovniku": "Pelat od paradajza MK12 425ml",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 425,
+   "opis": "425 g",
+   "naziv": "Pelat od paradajza 425ml"
+  },
+  "maxi": {
+   "barkod": "5202336161751",
+   "naziv_u_cenovniku": "Paradajz seckani Gustona 400g",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Paradajz seckani Gustona 400g"
+  },
+  "idea": {
+   "barkod": "3838900843178",
+   "naziv_u_cenovniku": "PARADAJZ PELAT 400G GARDEN GOOD",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Paradajz pelat 400g"
+  },
+  "roda": {
+   "barkod": "3838900843178",
+   "naziv_u_cenovniku": "PARADAJZ PELAT 400G GARDEN GOOD",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Paradajz pelat 400g"
+  }
+ },
+ "kpasulj": {
+  "lidl": {
+   "barkod": "4056489468455",
+   "naziv_u_cenovniku": "Sterilisani beli pasulj MK12 425ml",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 425,
+   "opis": "425 g",
+   "naziv": "Sterilisani beli pasulj 425ml"
+  },
+  "maxi": {
+   "barkod": "5202336172184",
+   "naziv_u_cenovniku": "Pasulj beli Cannelinni Gustona 400g",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Pasulj beli Cannellini Gustona 400g"
+  },
+  "idea": {
+   "barkod": "3838900842928",
+   "naziv_u_cenovniku": "PASULJ BELI 400G GARDEN GOOD",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Pasulj beli 400g Garden Good"
+  },
+  "roda": {
+   "barkod": "3838900842928",
+   "naziv_u_cenovniku": "PASULJ BELI 400G GARDEN GOOD",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Pasulj beli 400g Garden Good"
+  }
+ },
+ "tortilja": {
+  "lidl": {
+   "barkod": "4056489328766",
+   "naziv_u_cenovniku": "Tortilja wraps 6x25cm MK20 370g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 370,
+   "opis": "370 g",
+   "naziv": "Tortilja wraps 6 kom 370g"
+  },
+  "maxi": {
+   "barkod": "8600197487480",
+   "naziv_u_cenovniku": "Tortilja od celog zrna World's Mark 370g",
+   "format": "Maxi",
+   "pakovanje": 370,
+   "opis": "370 g",
+   "naziv": "Tortilje od celog zrna 370g"
+  },
+  "idea": {
+   "barkod": "8606020111843",
+   "naziv_u_cenovniku": "TORTILLA MEXICANA ORIGINAL 320G",
+   "format": "IDEA",
+   "pakovanje": 320,
+   "opis": "320 g",
+   "naziv": "Tortilla Mexicana original 320g"
+  },
+  "roda": {
+   "barkod": "8606020111843",
+   "naziv_u_cenovniku": "TORTILLA MEXICANA ORIGINAL 320G",
+   "format": "RODA",
+   "pakovanje": 320,
+   "opis": "320 g",
+   "naziv": "Tortilla Mexicana original 320g"
+  }
+ },
+ "boranija": {
+  "lidl": {
+   "barkod": "4056489996262",
+   "naziv_u_cenovniku": "Smrznuta boranija žuta MK20 450g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Smrznuta boranija žuta 450g"
+  },
+  "maxi": {
+   "barkod": "8600197490497",
+   "naziv_u_cenovniku": "Smrznuta boranija zelena Gustona 450g",
+   "format": "Maxi",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Smrznuta boranija zelena Gustona 450g"
+  },
+  "idea": {
+   "barkod": "3838900835272",
+   "naziv_u_cenovniku": "BORANIJA ZELENA 450G GARDEN GOOD",
+   "format": "IDEA",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Boranija zelena 450g Garden Good"
+  },
+  "roda": {
+   "barkod": "3838900835272",
+   "naziv_u_cenovniku": "BORANIJA ZELENA 450G GARDEN GOOD",
+   "format": "RODA",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Boranija zelena 450g Garden Good"
+  }
+ },
+ "mpovrce": {
+  "lidl": {
+   "barkod": "4056489431572",
+   "naziv_u_cenovniku": "Smrznuta mešavina povrća SK7 450g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Smrznuta mešavina povrća 450g"
+  },
+  "maxi": {
+   "barkod": "8606029610095",
+   "naziv_u_cenovniku": "Mesano povrce za belu corbu Frikom 400g",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Mešano povrće Frikom 400g"
+  },
+  "idea": {
+   "barkod": "3838900835364",
+   "naziv_u_cenovniku": "MEŠAVINA POVRĆA ZA ĐUVEČ 450G GG",
+   "format": "IDEA",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Mešavina povrća za đuveč 450g"
+  },
+  "roda": {
+   "barkod": "3838900835364",
+   "naziv_u_cenovniku": "MEŠAVINA POVRĆA ZA ĐUVEČ 450G GG",
+   "format": "RODA",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Mešavina povrća za đuveč 450g"
+  }
+ },
+ "hleb": {
+  "lidl": {
+   "barkod": "4335619185807",
+   "naziv_u_cenovniku": "Hleb beli MK10 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Hleb beli 500g"
+  },
+  "maxi": {
+   "barkod": "8600197262421",
+   "naziv_u_cenovniku": "Hleb beli seceni Maxi 500g",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Hleb beli sečeni Maxi 500g"
+  },
+  "idea": {
+   "barkod": "8605028617920",
+   "naziv_u_cenovniku": "HLEB BELI REZANI 500G GRANO DORO",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Hleb beli rezani 500g"
+  },
+  "roda": {
+   "barkod": "8605028617920",
+   "naziv_u_cenovniku": "HLEB BELI REZANI 500G GRANO DORO",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Hleb beli rezani 500g"
+  }
+ },
+ "jogurt": {
+  "lidl": {
+   "barkod": "4056489509387",
+   "naziv_u_cenovniku": "Jogurt 2,8% 1kg MK6 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Jogurt 2,8% 1kg"
+  },
+  "maxi": {
+   "barkod": "8600197452457",
+   "naziv_u_cenovniku": "Jogurt 2.8%mm Maxi 1kg",
+   "format": "Maxi",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Jogurt 2,8% Maxi 1kg"
+  },
+  "idea": {
+   "barkod": "8605028617487",
+   "naziv_u_cenovniku": "JOGURT 2.8%MM 1KG K PLUS",
+   "format": "IDEA",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Jogurt 2,8% K Plus 1kg"
+  },
+  "roda": {
+   "barkod": "8605028617487",
+   "naziv_u_cenovniku": "JOGURT 2.8%MM 1KG K PLUS",
+   "format": "RODA",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Jogurt 2,8% K Plus 1kg"
+  }
+ },
+ "kmleko": {
+  "lidl": {
+   "barkod": "4056489735939",
+   "naziv_u_cenovniku": "Kiselo mleko 2,8% MK6 700g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 700,
+   "opis": "700 g",
+   "naziv": "Kiselo mleko 2,8% 700g"
+  },
+  "maxi": {
+   "barkod": "8600197429602",
+   "naziv_u_cenovniku": "Kiselo mleko 2.8% mm Maxi 400g",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Kiselo mleko 2,8% Maxi 400g"
+  },
+  "idea": {
+   "barkod": "8605028617555",
+   "naziv_u_cenovniku": "KISELO MLEKO 2.8%MM 400G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Kiselo mleko 2,8% K Plus 400g"
+  },
+  "roda": {
+   "barkod": "8605028617555",
+   "naziv_u_cenovniku": "KISELO MLEKO 2.8%MM 400G K PLUS",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Kiselo mleko 2,8% K Plus 400g"
+  }
+ },
+ "grcki": {
+  "lidl": {
+   "barkod": "4335619186323",
+   "naziv_u_cenovniku": "Proteinski grčki jogurt 2% MK12 400g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Proteinski grčki jogurt 2% 400g"
+  },
+  "maxi": {
+   "barkod": "8606002110543",
+   "naziv_u_cenovniku": "Grcki jogurt Dukatos Dukat 400g",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Grčki jogurt Dukatos 400g"
+  },
+  "idea": {
+   "barkod": "5202178005749",
+   "naziv_u_cenovniku": "JOGURT GRČKI TIP 2% 150G OLYMPUS",
+   "format": "IDEA",
+   "pakovanje": 150,
+   "opis": "150 g",
+   "naziv": "Grčki jogurt 0% Olympus 150g"
+  },
+  "roda": {
+   "barkod": "5202178005749",
+   "naziv_u_cenovniku": "JOGURT GRČKI TIP 2% 150G OLYMPUS",
+   "format": "RODA",
+   "pakovanje": 150,
+   "opis": "150 g",
+   "naziv": "Grčki jogurt 0% Olympus 150g"
+  }
+ },
+ "spavlaka": {
+  "lidl": {
+   "barkod": "4056489274131",
+   "naziv_u_cenovniku": "Pavlaka za kuvanje 20% MK12 500ml",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 ml",
+   "naziv": "Pavlaka za kuvanje 20% 500ml"
+  },
+  "maxi": {
+   "barkod": "3850354012368",
+   "naziv_u_cenovniku": "Pavlaka za kuvanje President 200g",
+   "format": "Maxi",
+   "pakovanje": 200,
+   "opis": "200 g",
+   "naziv": "Pavlaka za kuvanje President 200g"
+  },
+  "idea": {
+   "barkod": "8601500139195",
+   "naziv_u_cenovniku": "KREM ZA KUVANJE 20% 500ML IMLEK",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 ml",
+   "naziv": "Krem za kuvanje 20% Imlek 500ml"
+  },
+  "roda": {
+   "barkod": "8601500139195",
+   "naziv_u_cenovniku": "KREM ZA KUVANJE 20% 500ML IMLEK",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 ml",
+   "naziv": "Krem za kuvanje 20% Imlek 500ml"
+  }
+ },
+ "maslac": {
+  "lidl": {
+   "barkod": "4335619185708",
+   "naziv_u_cenovniku": "Maslac 82% MK24 250g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 250,
+   "opis": "250 g",
+   "naziv": "Maslac 82% 250g"
+  },
+  "maxi": {
+   "barkod": "8600197492057",
+   "naziv_u_cenovniku": "Maslac Maxi 125g",
+   "format": "Maxi",
+   "pakovanje": 125,
+   "opis": "125 g",
+   "naziv": "Maslac Maxi 125g"
+  },
+  "idea": {
+   "barkod": "8605002323519",
+   "naziv_u_cenovniku": "MASLAC 125G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 125,
+   "opis": "125 g",
+   "naziv": "Maslac K Plus 125g"
+  },
+  "roda": {
+   "barkod": "8605002323519",
+   "naziv_u_cenovniku": "MASLAC 125G K PLUS",
+   "format": "RODA",
+   "pakovanje": 125,
+   "opis": "125 g",
+   "naziv": "Maslac K Plus 125g"
+  }
+ },
+ "kajmak": {
+  "lidl": {
+   "barkod": "0000020965242",
+   "naziv_u_cenovniku": "Krem kajmak MK12 250g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 250,
+   "opis": "250 g",
+   "naziv": "Krem kajmak 250g"
+  },
+  "maxi": {
+   "barkod": "8606002112684",
+   "naziv_u_cenovniku": "Kajmak mladi President 100g",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "100 g",
+   "naziv": "Kajmak mladi President 100g"
+  },
+  "idea": {
+   "barkod": "8606109378068",
+   "naziv_u_cenovniku": "KAJMAK MLADI RNF SUVOBOR",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Kajmak mladi Suvobor, 1.000,50 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "8606109378068",
+   "naziv_u_cenovniku": "KAJMAK MLADI RNF SUVOBOR",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Kajmak mladi Suvobor, 1.000,50 din/kg",
+   "na_meru": true
+  }
+ },
+ "mocarela": {
+  "lidl": {
+   "barkod": "4056489126867",
+   "naziv_u_cenovniku": "Mozzarella Classic MK40 125g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 125,
+   "opis": "125 g",
+   "naziv": "Mozzarella Classic 125g"
+  },
+  "maxi": {
+   "barkod": "8600197482522",
+   "naziv_u_cenovniku": "Mozzarella Excellent 125g",
+   "format": "Maxi",
+   "pakovanje": 125,
+   "opis": "125 g",
+   "naziv": "Mozzarella Excellent 125g"
+  },
+  "idea": {
+   "barkod": "8605028615148",
+   "naziv_u_cenovniku": "SIR MOZZARELA 125G DELISO",
+   "format": "IDEA",
+   "pakovanje": 125,
+   "opis": "125 g",
+   "naziv": "Sir mozzarela Deliso 125g"
+  },
+  "roda": {
+   "barkod": "8605028615148",
+   "naziv_u_cenovniku": "SIR MOZZARELA 125G DELISO",
+   "format": "RODA",
+   "pakovanje": 125,
+   "opis": "125 g",
+   "naziv": "Sir mozzarela Deliso 125g"
+  }
+ },
+ "gauda": {
+  "lidl": {
+   "barkod": "0000020805845",
+   "naziv_u_cenovniku": "Gauda sir MK16 700g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 700,
+   "opis": "700 g",
+   "naziv": "Gauda sir 700g"
+  },
+  "maxi": {
+   "barkod": "8600197490299",
+   "naziv_u_cenovniku": "Sir Gauda 48% Maxi 150g slajs",
+   "format": "Maxi",
+   "pakovanje": 150,
+   "opis": "150 g",
+   "naziv": "Sir gauda 48% Maxi, slajs 150g"
+  },
+  "idea": {
+   "barkod": "0000002702385",
+   "naziv_u_cenovniku": "SIR POLUTVRDI GAUDA 48%MM",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Sir gauda 48%, 915,00 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000002702385",
+   "naziv_u_cenovniku": "SIR POLUTVRDI GAUDA 48%MM",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Sir gauda 48%, 915,00 din/kg",
+   "na_meru": true
+  }
+ },
+ "cevapi": {
+  "lidl": {
+   "barkod": "4335619187276",
+   "naziv_u_cenovniku": "Ćevapčići od svinjskog mesa MK15 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Ćevapčići od svinjskog mesa 1kg"
+  },
+  "maxi": {
+   "barkod": "8606107063713",
+   "naziv_u_cenovniku": "Cevapi 510g,SvezeM",
+   "format": "Maxi",
+   "pakovanje": 510,
+   "opis": "510 g",
+   "naziv": "Ćevapi 510g Sveže meso"
+  },
+  "idea": {
+   "barkod": "8605002347782",
+   "naziv_u_cenovniku": "ĆEVAPČIĆI 400G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Ćevapčići K Plus 400g"
+  },
+  "roda": {
+   "barkod": "8605002347782",
+   "naziv_u_cenovniku": "ĆEVAPČIĆI 400G K PLUS",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Ćevapčići K Plus 400g"
+  }
+ },
+ "pljesk": {
+  "lidl": {
+   "barkod": "4335619187283",
+   "naziv_u_cenovniku": "Pljeskavica od svinjskog mesa MK10 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Pljeskavica od svinjskog mesa 1kg"
+  },
+  "maxi": {
+   "barkod": "8606019230128",
+   "naziv_u_cenovniku": "Pljeskavica 250g",
+   "format": "Maxi",
+   "pakovanje": 250,
+   "opis": "250 g",
+   "naziv": "Pljeskavica 250g"
+  },
+  "idea": {
+   "barkod": "8605002347805",
+   "naziv_u_cenovniku": "PLJESKAVICE 400G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Pljeskavice K Plus 400g"
+  },
+  "roda": {
+   "barkod": "8605002347805",
+   "naziv_u_cenovniku": "PLJESKAVICE 400G K PLUS",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Pljeskavice K Plus 400g"
+  }
+ },
+ "sunka": {
+  "lidl": {
+   "barkod": "8600763041290",
+   "naziv_u_cenovniku": "Stišnjena šunka_MK8 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Stišnjena šunka 500g"
+  },
+  "maxi": {
+   "barkod": "8606018041541",
+   "naziv_u_cenovniku": "Stis.sunka u zast.atm.Maxi 100g",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "100 g",
+   "naziv": "Stišnjena šunka Maxi 100g"
+  },
+  "idea": {
+   "barkod": "8605002351390",
+   "naziv_u_cenovniku": "ŠUNKA PIZZA 300G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 300,
+   "opis": "300 g",
+   "naziv": "Šunka pizza K Plus 300g"
+  },
+  "roda": {
+   "barkod": "8605002351390",
+   "naziv_u_cenovniku": "ŠUNKA PIZZA 300G K PLUS",
+   "format": "RODA",
+   "pakovanje": 300,
+   "opis": "300 g",
+   "naziv": "Šunka pizza K Plus 300g"
+  }
+ },
+ "slanina": {
+  "lidl": {
+   "barkod": "4056489995562",
+   "naziv_u_cenovniku": "Slanina narezana bez kože MK20 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Slanina narezana bez kože 500g"
+  },
+  "maxi": {
+   "barkod": "8606018041602",
+   "naziv_u_cenovniku": "Slanina mesnata u zast.atm.Maxi 100g",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "100 g",
+   "naziv": "Slanina mesnata Maxi 100g"
+  },
+  "idea": {
+   "barkod": "0000002766417",
+   "naziv_u_cenovniku": "SLANINA DIMLJENA K PLUS",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Slanina dimljena K Plus, 525,00 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000002766417",
+   "naziv_u_cenovniku": "SLANINA DIMLJENA K PLUS",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Slanina dimljena K Plus, 525,00 din/kg",
+   "na_meru": true
+  }
+ },
+ "vrat": {
+  "lidl": {
+   "barkod": "4056489087533",
+   "naziv_u_cenovniku": "Svinj. vrat bez koske narezan MK20 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Svinjski vrat bez koske, narezan 500g"
+  },
+  "maxi": {
+   "barkod": "8606019230050",
+   "naziv_u_cenovniku": "Svinjski vrat sk 510g",
+   "format": "Maxi Online",
+   "pakovanje": 510,
+   "opis": "510 g",
+   "naziv": "Svinjski vrat sa koskom 510g"
+  },
+  "idea": {
+   "barkod": "2051725000002",
+   "naziv_u_cenovniku": "SVINJSKI VRAT SK M",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Svinjski vrat sa koskom, 749,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "2051725000002",
+   "naziv_u_cenovniku": "SVINJSKI VRAT SK M",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Svinjski vrat sa koskom, 749,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "krila": {
+  "lidl": {
+   "barkod": "2700661000000",
+   "naziv_u_cenovniku": "Pileća krilca bez špiceva MK12 ca. 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "oko 1 kg",
+   "naziv": "Pileća krilca bez špiceva ~1kg"
+  },
+  "maxi": {
+   "barkod": "8600197386776",
+   "naziv_u_cenovniku": "Pileca krila 500 gr Sveze M",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Pileća krila 500g Sveže meso"
+  },
+  "idea": {
+   "barkod": "2502230973584",
+   "naziv_u_cenovniku": "PILEĆA KRILA RFZ MM",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Pileća krila, 339,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "2502230973584",
+   "naziv_u_cenovniku": "PILEĆA KRILA RFZ MM",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Pileća krila, 339,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "jetra": {
+  "lidl": {
+   "barkod": "4335619187344",
+   "naziv_u_cenovniku": "Pileća jetra i srce MK18 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Pileća jetra i srce 500g"
+  },
+  "maxi": {
+   "barkod": "8600197386769",
+   "naziv_u_cenovniku": "Pileca jetra i srce 500gr Sveze M",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Pileća jetra i srce 500g"
+  },
+  "idea": {
+   "barkod": "2502230973577",
+   "naziv_u_cenovniku": "PILEĆA JETRA I SRCE RFZ MM",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Pileća jetra i srce, 339,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "2502230973577",
+   "naziv_u_cenovniku": "PILEĆA JETRA I SRCE RFZ MM",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Pileća jetra i srce, 339,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "virsle": {
+  "lidl": {
+   "barkod": "4056489508595",
+   "naziv_u_cenovniku": "Pileća viršla MK20 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Pileća viršla 500g"
+  },
+  "maxi": {
+   "barkod": "8600197486841",
+   "naziv_u_cenovniku": "Delikates virsla Maxi 205g",
+   "format": "Maxi",
+   "pakovanje": 205,
+   "opis": "205 g",
+   "naziv": "Delikates viršla Maxi 205g"
+  },
+  "idea": {
+   "barkod": "2025148000000",
+   "naziv_u_cenovniku": "VIRŠLA PILEĆA VAC GOMBIT",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Viršla pileća Gombit, 198,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "2025148000000",
+   "naziv_u_cenovniku": "VIRŠLA PILEĆA VAC GOMBIT",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Viršla pileća Gombit, 198,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "pastrmka": {
+  "lidl": {
+   "barkod": "2703349000000",
+   "naziv_u_cenovniku": "Pastrmka očišćena ca. 600g MK5,4kg ca.600g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 600,
+   "opis": "oko 600 g",
+   "naziv": "Pastrmka očišćena ~600g"
+  },
+  "maxi": {
+   "barkod": "8606028000194",
+   "naziv_u_cenovniku": "Pakovana ociscena pastrmka 600g Vasovic",
+   "format": "Maxi",
+   "pakovanje": 600,
+   "opis": "600 g",
+   "naziv": "Očišćena pastrmka Vasović 600g"
+  },
+  "idea": {
+   "barkod": "0000002712309",
+   "naziv_u_cenovniku": "PASTRMKA BARKA CCA 1KG PRINCIPAL",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Pastrmka Principal, 752,81 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000002712309",
+   "naziv_u_cenovniku": "PASTRMKA BARKA CCA 1KG PRINCIPAL",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Pastrmka Principal, 752,81 din/kg",
+   "na_meru": true
+  }
+ },
+ "karfiol": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Karfiol, rinfuz 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Karfiol, 199,99 din/kg",
+   "na_meru": true
+  },
+  "maxi": {
+   "barkod": "0000002809443",
+   "naziv_u_cenovniku": "Karfiol",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Karfiol, 199,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000122089641",
+   "naziv_u_cenovniku": "KARFIOL",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Karfiol, 229,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000122089641",
+   "naziv_u_cenovniku": "KARFIOL",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Karfiol, 229,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "brokoli": {
+  "lidl": {
+   "barkod": "8712294012950",
+   "naziv_u_cenovniku": "Brokoli, 500g 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Brokoli 500g"
+  },
+  "maxi": {
+   "barkod": "8600197490558",
+   "naziv_u_cenovniku": "Smrznuti brokoli Gustona 450g",
+   "format": "Maxi",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "Smrznuti brokoli Gustona 450g"
+  },
+  "idea": {
+   "barkod": "0000122089725",
+   "naziv_u_cenovniku": "BROKOLI",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Brokoli, 269,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000122089725",
+   "naziv_u_cenovniku": "BROKOLI",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Brokoli, 269,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "patl": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Plavi patlidžan, rinfuz 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Plavi patlidžan, 219,99 din/kg",
+   "na_meru": true
+  },
+  "maxi": {
+   "barkod": "8600197405880",
+   "naziv_u_cenovniku": "Plavi patlidzan",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Plavi patlidžan, 219,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000121098314",
+   "naziv_u_cenovniku": "PATLIDŽAN PLAVI",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Patlidžan plavi, 249,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000121098314",
+   "naziv_u_cenovniku": "PATLIDŽAN PLAVI",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Patlidžan plavi, 249,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "krast": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Krastavac, rinfuz 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Krastavac, 169,99 din/kg",
+   "na_meru": true
+  },
+  "maxi": {
+   "barkod": "0000002820659",
+   "naziv_u_cenovniku": "Krastavac domaci",
+   "format": "Maxi Online",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Krastavac domaći, 169,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000125000005",
+   "naziv_u_cenovniku": "KRASTAVAC",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Krastavac, 169,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000125000005",
+   "naziv_u_cenovniku": "KRASTAVAC",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Krastavac, 169,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "zsalata": {
+  "lidl": {
+   "barkod": "0000020343606",
+   "naziv_u_cenovniku": "Zelena salata puterica, komad 1kom.",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1,
+   "opis": "1 glavica",
+   "naziv": "Zelena salata puterica"
+  },
+  "maxi": {
+   "barkod": "0000002381782",
+   "naziv_u_cenovniku": "Salata Iceberg komad",
+   "format": "Maxi",
+   "pakovanje": 1,
+   "opis": "1 glavica",
+   "naziv": "Salata iceberg, komad"
+  },
+  "idea": {
+   "barkod": "0000120098976",
+   "naziv_u_cenovniku": "SALATA ZELENA DOMAĆA",
+   "format": "IDEA",
+   "pakovanje": 1,
+   "opis": "1 glavica",
+   "naziv": "Salata zelena domaća"
+  },
+  "roda": {
+   "barkod": "0000120098976",
+   "naziv_u_cenovniku": "SALATA ZELENA DOMAĆA",
+   "format": "RODA",
+   "pakovanje": 1,
+   "opis": "1 glavica",
+   "naziv": "Salata zelena domaća"
+  }
+ },
+ "limun": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Limun, rinfuz 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Limun, 149,99 din/kg",
+   "na_meru": true
+  },
+  "maxi": {
+   "barkod": "8605043001520",
+   "naziv_u_cenovniku": "Limun 1kg",
+   "format": "Maxi Online",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Limun, 159,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000101101107",
+   "naziv_u_cenovniku": "LIMUN",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Limun, 169,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000101101107",
+   "naziv_u_cenovniku": "LIMUN",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Limun, 169,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "praz": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Domaći praziluk, komad 1kom.",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 250,
+   "opis": "1 kom",
+   "naziv": "Domaći praziluk, komad"
+  },
+  "maxi": {
+   "barkod": "8600197481228",
+   "naziv_u_cenovniku": "Praziluk komad",
+   "format": "Maxi",
+   "pakovanje": 250,
+   "opis": "1 kom",
+   "naziv": "Praziluk, komad"
+  },
+  "idea": {
+   "barkod": "2501470000173",
+   "naziv_u_cenovniku": "PRAZILUK KOMAD",
+   "format": "IDEA",
+   "pakovanje": 250,
+   "opis": "1 kom",
+   "naziv": "Praziluk, komad"
+  },
+  "roda": {
+   "barkod": "2501470000173",
+   "naziv_u_cenovniku": "PRAZILUK KOMAD",
+   "format": "RODA",
+   "pakovanje": 250,
+   "opis": "1 kom",
+   "naziv": "Praziluk, komad"
+  }
+ },
+ "cvekla": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Cvekla, rinfuz 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Cvekla, 69,99 din/kg",
+   "na_meru": true
+  },
+  "maxi": {
+   "barkod": "0000002820627",
+   "naziv_u_cenovniku": "Cvekla",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Cvekla, 69,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000123100848",
+   "naziv_u_cenovniku": "CVEKLA DOMAĆA",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Cvekla domaća, 69,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000123100848",
+   "naziv_u_cenovniku": "CVEKLA DOMAĆA",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Cvekla domaća, 69,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "kelj": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Kelj 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Kelj 1kg"
+  },
+  "maxi": {
+   "barkod": "0000002810079",
+   "naziv_u_cenovniku": "Kelj domaci",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Kelj domaći, 119,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000122089624",
+   "naziv_u_cenovniku": "KELJ DOMAĆI",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Kelj domaći, 119,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000122089624",
+   "naziv_u_cenovniku": "KELJ DOMAĆI",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Kelj domaći, 119,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "celer": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Celer koren, rinfuz 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Celer koren, 149,99 din/kg",
+   "na_meru": true
+  },
+  "maxi": {
+   "barkod": "0000002820631",
+   "naziv_u_cenovniku": "Celer koren",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Celer koren, 139,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000123100846",
+   "naziv_u_cenovniku": "CELER KOREN",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Celer koren, 149,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000123100846",
+   "naziv_u_cenovniku": "CELER KOREN",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Celer koren, 149,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "batat": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Slatki krompir (batat), rinfuz 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Batat, 199,99 din/kg",
+   "na_meru": true
+  },
+  "maxi": {
+   "barkod": "0000002810862",
+   "naziv_u_cenovniku": "Krompir slatki batat",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Batat, 199,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000137009734",
+   "naziv_u_cenovniku": "BATAT",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Batat, 199,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000137009734",
+   "naziv_u_cenovniku": "BATAT",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Batat, 199,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "bundeva": {
+  "lidl": {
+   "barkod": "",
+   "naziv_u_cenovniku": "Bundeva muskat 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Bundeva muskat, 69,99 din/kg",
+   "na_meru": true
+  },
+  "maxi": {
+   "barkod": "0000002806641",
+   "naziv_u_cenovniku": "Bundeva muskat",
+   "format": "Maxi",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Bundeva muskat, 69,99 din/kg",
+   "na_meru": true
+  },
+  "idea": {
+   "barkod": "0000123100910",
+   "naziv_u_cenovniku": "BUNDEVA DOMAĆA",
+   "format": "IDEA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Bundeva domaća, 69,99 din/kg",
+   "na_meru": true
+  },
+  "roda": {
+   "barkod": "0000123100910",
+   "naziv_u_cenovniku": "BUNDEVA DOMAĆA",
+   "format": "RODA",
+   "pakovanje": 100,
+   "opis": "na meru",
+   "naziv": "Bundeva domaća, 69,99 din/kg",
+   "na_meru": true
+  }
+ },
+ "brasno": {
+  "lidl": {
+   "barkod": "4056489509776",
+   "naziv_u_cenovniku": "Brašno tip 400 MK10 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Brašno tip 400 1kg"
+  },
+  "maxi": {
+   "barkod": "8600197390049",
+   "naziv_u_cenovniku": "Psenicno brasno T400 glatko Maxi 1kg",
+   "format": "Maxi",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Pšenično brašno T-400 Maxi 1kg"
+  },
+  "idea": {
+   "barkod": "8605002347553",
+   "naziv_u_cenovniku": "BRAŠNO T400 MEKO 1KG RIAL",
+   "format": "IDEA",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Brašno T-400 meko Rial 1kg"
+  },
+  "roda": {
+   "barkod": "8605002347553",
+   "naziv_u_cenovniku": "BRAŠNO T400 MEKO 1KG RIAL",
+   "format": "RODA",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Brašno T-400 meko Rial 1kg"
+  }
+ },
+ "griz": {
+  "lidl": {
+   "barkod": "4335619433939",
+   "naziv_u_cenovniku": "Pšenični griz 500g MK10 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Pšenični griz 500g"
+  },
+  "maxi": {
+   "barkod": "8600197394276",
+   "naziv_u_cenovniku": "Griz Psenicni Maxi 400g",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Griz pšenični Maxi 400g"
+  },
+  "idea": {
+   "barkod": "8605028614097",
+   "naziv_u_cenovniku": "GRIZ PŠENIČNI 400G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Griz pšenični K Plus 400g"
+  },
+  "roda": {
+   "barkod": "8605028614097",
+   "naziv_u_cenovniku": "GRIZ PŠENIČNI 400G K PLUS",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Griz pšenični K Plus 400g"
+  }
+ },
+ "penne": {
+  "lidl": {
+   "barkod": "4013159604551",
+   "naziv_u_cenovniku": "Durum Makaroni MK24 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Durum makaroni 500g"
+  },
+  "maxi": {
+   "barkod": "5202336146727",
+   "naziv_u_cenovniku": "Penne rigate World's market 500g",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Penne rigate World's Market 500g"
+  },
+  "idea": {
+   "barkod": "3850334017543",
+   "naziv_u_cenovniku": "TESTENINA PENNE RIGATE 500G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Penne rigate K Plus 500g"
+  },
+  "roda": {
+   "barkod": "3850334017543",
+   "naziv_u_cenovniku": "TESTENINA PENNE RIGATE 500G K PLUS",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Penne rigate K Plus 500g"
+  }
+ },
+ "lazanje": {
+  "lidl": {
+   "barkod": "4056489633341",
+   "naziv_u_cenovniku": "Durum Lazanje MK15  500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Durum lazanje 500g"
+  },
+  "maxi": {
+   "barkod": "5202336147274",
+   "naziv_u_cenovniku": "Kore za lazanju World's market 500g",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Kore za lazanju World's Market 500g"
+  },
+  "idea": {
+   "barkod": "8600101626097",
+   "naziv_u_cenovniku": "KORE ZA LAZANJE 500G NATURA VITA",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Kore za lazanje Natura Vita 500g"
+  },
+  "roda": {
+   "barkod": "8600101626097",
+   "naziv_u_cenovniku": "KORE ZA LAZANJE 500G NATURA VITA",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Kore za lazanje Natura Vita 500g"
+  }
+ },
+ "kvasac": {
+  "lidl": {
+   "barkod": "0000041017708",
+   "naziv_u_cenovniku": "Uniferm kvasac MK24 42g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 42,
+   "opis": "42 g",
+   "naziv": "Kvasac Uniferm 42g"
+  },
+  "maxi": {
+   "barkod": "8600197249828",
+   "naziv_u_cenovniku": "Suvi Kvasac pekarski Maxi 10g",
+   "format": "Maxi",
+   "pakovanje": 10,
+   "opis": "10 g",
+   "naziv": "Suvi kvasac Maxi 10g"
+  },
+  "idea": {
+   "barkod": "4101710060424",
+   "naziv_u_cenovniku": "KVASAC 42G LINCO",
+   "format": "IDEA",
+   "pakovanje": 42,
+   "opis": "42 g",
+   "naziv": "Kvasac Linco 42g"
+  },
+  "roda": {
+   "barkod": "4101710060424",
+   "naziv_u_cenovniku": "KVASAC 42G LINCO",
+   "format": "RODA",
+   "pakovanje": 42,
+   "opis": "42 g",
+   "naziv": "Kvasac Linco 42g"
+  }
+ },
+ "ajvar": {
+  "lidl": {
+   "barkod": "0000020156343",
+   "naziv_u_cenovniku": "Ajvar blagi (OM 690g) MK12 720ml",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 690,
+   "opis": "690 g",
+   "naziv": "Ajvar blagi 690g"
+  },
+  "maxi": {
+   "barkod": "8600197445077",
+   "naziv_u_cenovniku": "Ajvar blagi Maxi 340g",
+   "format": "Maxi",
+   "pakovanje": 340,
+   "opis": "340 g",
+   "naziv": "Ajvar blagi Maxi 340g"
+  },
+  "idea": {
+   "barkod": "3850334032980",
+   "naziv_u_cenovniku": "AJVAR BLAGI SA POVRĆEM 680G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 680,
+   "opis": "680 g",
+   "naziv": "Ajvar blagi K Plus 680g"
+  },
+  "roda": {
+   "barkod": "3850334032980",
+   "naziv_u_cenovniku": "AJVAR BLAGI SA POVRĆEM 680G K PLUS",
+   "format": "RODA",
+   "pakovanje": 680,
+   "opis": "680 g",
+   "naziv": "Ajvar blagi K Plus 680g"
+  }
+ },
+ "pasir": {
+  "lidl": {
+   "barkod": "0000020163419",
+   "naziv_u_cenovniku": "Pasirani paradajz 10,5 MK16 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Pasirani paradajz 500g"
+  },
+  "maxi": {
+   "barkod": "5202336161898",
+   "naziv_u_cenovniku": "Passata Gustona 500ml",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 ml",
+   "naziv": "Passata Gustona 500ml"
+  },
+  "idea": {
+   "barkod": "8605002343449",
+   "naziv_u_cenovniku": "PARADAJZ PASIRANI 500G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Paradajz pasirani K Plus 500g"
+  },
+  "roda": {
+   "barkod": "8605002343449",
+   "naziv_u_cenovniku": "PARADAJZ PASIRANI 500G K PLUS",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Paradajz pasirani K Plus 500g"
+  }
+ },
+ "majonez": {
+  "lidl": {
+   "barkod": "0000020965006",
+   "naziv_u_cenovniku": "Majonez delikates MK16 300ml",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 300,
+   "opis": "300 ml",
+   "naziv": "Majonez delikates 300ml"
+  },
+  "maxi": {
+   "barkod": "8600197485523",
+   "naziv_u_cenovniku": "Majonez delikates Maxi 300ml",
+   "format": "Maxi",
+   "pakovanje": 300,
+   "opis": "300 ml",
+   "naziv": "Majonez delikates Maxi 300ml"
+  },
+  "idea": {
+   "barkod": "8605028615681",
+   "naziv_u_cenovniku": "MAJONEZ 300ML K PLUS",
+   "format": "IDEA",
+   "pakovanje": 300,
+   "opis": "300 ml",
+   "naziv": "Majonez K Plus 300ml"
+  },
+  "roda": {
+   "barkod": "8605028615681",
+   "naziv_u_cenovniku": "MAJONEZ 300ML K PLUS",
+   "format": "RODA",
+   "pakovanje": 300,
+   "opis": "300 ml",
+   "naziv": "Majonez K Plus 300ml"
+  }
+ },
+ "kecap": {
+  "lidl": {
+   "barkod": "4056489925958",
+   "naziv_u_cenovniku": "Kečap SK1 460g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 460,
+   "opis": "460 g",
+   "naziv": "Kečap 460g"
+  },
+  "maxi": {
+   "barkod": "8600197020298",
+   "naziv_u_cenovniku": "Kecap blagi Premia 500g ",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Kečap blagi Premia 500g"
+  },
+  "idea": {
+   "barkod": "8605002307120",
+   "naziv_u_cenovniku": "KEČAP K PLUS PIZZA 500G",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Kečap pizza K Plus 500g"
+  },
+  "roda": {
+   "barkod": "8605002307120",
+   "naziv_u_cenovniku": "KEČAP K PLUS PIZZA 500G",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Kečap pizza K Plus 500g"
+  }
+ },
+ "kornison": {
+  "lidl": {
+   "barkod": "0000020196301",
+   "naziv_u_cenovniku": "Kornišoni SK1 370ml",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 370,
+   "opis": "370 ml",
+   "naziv": "Kornišoni 370ml"
+  },
+  "maxi": {
+   "barkod": "8600197264784",
+   "naziv_u_cenovniku": "Kornison Maxi 680g",
+   "format": "Maxi",
+   "pakovanje": 680,
+   "opis": "680 g",
+   "naziv": "Kornišon Maxi 680g"
+  },
+  "idea": {
+   "barkod": "8605002306222",
+   "naziv_u_cenovniku": "KORNIŠONI 670G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 670,
+   "opis": "670 g",
+   "naziv": "Kornišoni K Plus 670g"
+  },
+  "roda": {
+   "barkod": "8605002306222",
+   "naziv_u_cenovniku": "KORNIŠONI 670G K PLUS",
+   "format": "RODA",
+   "pakovanje": 670,
+   "opis": "670 g",
+   "naziv": "Kornišoni K Plus 670g"
+  }
+ },
+ "kukuruz": {
+  "lidl": {
+   "barkod": "4056489499688",
+   "naziv_u_cenovniku": "Kukuruz šećerac (ATG 285g) MK12 425ml",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 285,
+   "opis": "285 g",
+   "naziv": "Kukuruz šećerac 425ml"
+  },
+  "maxi": {
+   "barkod": "5949065020507",
+   "naziv_u_cenovniku": "Kukuruz secerac Gustona 340g",
+   "format": "Maxi Online",
+   "pakovanje": 340,
+   "opis": "340 g",
+   "naziv": "Kukuruz šećerac Gustona 340g"
+  },
+  "idea": {
+   "barkod": "8605028600069",
+   "naziv_u_cenovniku": "KUKURUZ ŠEĆERAC KON 340G K PLUS GG",
+   "format": "IDEA",
+   "pakovanje": 340,
+   "opis": "340 g",
+   "naziv": "Kukuruz šećerac K Plus 340g"
+  },
+  "roda": {
+   "barkod": "8605028600069",
+   "naziv_u_cenovniku": "KUKURUZ ŠEĆERAC KON 340G K PLUS GG",
+   "format": "RODA",
+   "pakovanje": 340,
+   "opis": "340 g",
+   "naziv": "Kukuruz šećerac K Plus 340g"
+  }
+ },
+ "lebleb": {
+  "lidl": {
+   "barkod": "4335619378452",
+   "naziv_u_cenovniku": "Leblebije MK12 425ml",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 400,
+   "opis": "425 ml",
+   "naziv": "Leblebije 425ml"
+  },
+  "maxi": {
+   "barkod": "8590421074534",
+   "naziv_u_cenovniku": "Leblebija sterilisana Gustona 400g",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Leblebija sterilisana Gustona 400g"
+  },
+  "idea": {
+   "barkod": "3838900842843",
+   "naziv_u_cenovniku": "LEBLEBIJA 410G GARDEN GOOD",
+   "format": "IDEA",
+   "pakovanje": 410,
+   "opis": "410 g",
+   "naziv": "Leblebija Garden Good 410g"
+  },
+  "roda": {
+   "barkod": "3838900842843",
+   "naziv_u_cenovniku": "LEBLEBIJA 410G GARDEN GOOD",
+   "format": "RODA",
+   "pakovanje": 410,
+   "opis": "410 g",
+   "naziv": "Leblebija Garden Good 410g"
+  }
+ },
+ "cpasulj": {
+  "lidl": {
+   "barkod": "4056489468462",
+   "naziv_u_cenovniku": "Sterilisani crveni pasulj MK12 425ml",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 400,
+   "opis": "425 ml",
+   "naziv": "Sterilisani crveni pasulj 425ml"
+  },
+  "maxi": {
+   "barkod": "5202336172146",
+   "naziv_u_cenovniku": "Pasulj crveni Gustona 400g",
+   "format": "Maxi",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Pasulj crveni Gustona 400g"
+  },
+  "idea": {
+   "barkod": "3838900842942",
+   "naziv_u_cenovniku": "PASULJ CRVENI 400G GARDEN GOOD",
+   "format": "IDEA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Pasulj crveni Garden Good 400g"
+  },
+  "roda": {
+   "barkod": "3838900842942",
+   "naziv_u_cenovniku": "PASULJ CRVENI 400G GARDEN GOOD",
+   "format": "RODA",
+   "pakovanje": 400,
+   "opis": "400 g",
+   "naziv": "Pasulj crveni Garden Good 400g"
+  }
+ },
+ "sardina": {
+  "lidl": {
+   "barkod": "0000020322137",
+   "naziv_u_cenovniku": "Sardine u suc. ulju (OM 90g) MK50 125g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 125,
+   "opis": "125 g",
+   "naziv": "Sardine u suncokretovom ulju 125g"
+  },
+  "maxi": {
+   "barkod": "8600197459401",
+   "naziv_u_cenovniku": "Sardina u biljnom ulju Maxi 105g",
+   "format": "Maxi",
+   "pakovanje": 105,
+   "opis": "105 g",
+   "naziv": "Sardina u biljnom ulju Maxi 105g"
+  },
+  "idea": {
+   "barkod": "8605028608850",
+   "naziv_u_cenovniku": "SARDINE U BILJNOM ULJU 125G TM",
+   "format": "IDEA",
+   "pakovanje": 125,
+   "opis": "125 g",
+   "naziv": "Sardine u biljnom ulju 125g"
+  },
+  "roda": {
+   "barkod": "8605028608850",
+   "naziv_u_cenovniku": "SARDINE U BILJNOM ULJU 125G TM",
+   "format": "RODA",
+   "pakovanje": 125,
+   "opis": "125 g",
+   "naziv": "Sardine u biljnom ulju 125g"
+  }
+ },
+ "pecpap": {
+  "lidl": {
+   "barkod": "0000020781149",
+   "naziv_u_cenovniku": "Pečena paprika (OM 400g) MK12 720ml",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 400,
+   "opis": "720 ml",
+   "naziv": "Pečena paprika 720ml"
+  },
+  "maxi": {
+   "barkod": "8600197446272",
+   "naziv_u_cenovniku": "Pecena paprika Maxi 670g",
+   "format": "Maxi",
+   "pakovanje": 670,
+   "opis": "670 g",
+   "naziv": "Pečena paprika Maxi 670g"
+  },
+  "idea": {
+   "barkod": "3850334227027",
+   "naziv_u_cenovniku": "PAPRIKA PEČENA 680G K PLUS",
+   "format": "IDEA",
+   "pakovanje": 680,
+   "opis": "680 g",
+   "naziv": "Paprika pečena K Plus 680g"
+  },
+  "roda": {
+   "barkod": "3850334227027",
+   "naziv_u_cenovniku": "PAPRIKA PEČENA 680G K PLUS",
+   "format": "RODA",
+   "pakovanje": 680,
+   "opis": "680 g",
+   "naziv": "Paprika pečena K Plus 680g"
+  }
+ },
+ "njoke": {
+  "lidl": {
+   "barkod": "4056489041917",
+   "naziv_u_cenovniku": "Sveže njoke MK10 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Sveže njoke 500g"
+  },
+  "maxi": {
+   "barkod": "8600197055566",
+   "naziv_u_cenovniku": "Njoke Premia 500g",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Njoke Premia 500g"
+  },
+  "idea": {
+   "barkod": "8605002326626",
+   "naziv_u_cenovniku": "NJOKE SVEŽE MINUTE 500G",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Njoke sveže Minute 500g"
+  },
+  "roda": {
+   "barkod": "8605002326626",
+   "naziv_u_cenovniku": "NJOKE SVEŽE MINUTE 500G",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Njoke sveže Minute 500g"
+  }
+ },
+ "tofu": {
+  "lidl": {
+   "barkod": "4056489067771",
+   "naziv_u_cenovniku": "Tofu SK4 180g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 180,
+   "opis": "180 g",
+   "naziv": "Tofu 180g"
+  },
+  "maxi": {
+   "barkod": "8600197420616",
+   "naziv_u_cenovniku": "Tofu Nature's Promise 300g",
+   "format": "Maxi",
+   "pakovanje": 300,
+   "opis": "300 g",
+   "naziv": "Tofu Nature's Promise 300g"
+  },
+  "idea": {
+   "barkod": "8605028613601",
+   "naziv_u_cenovniku": "TOFU 250G ACTIVE ZONE",
+   "format": "IDEA",
+   "pakovanje": 250,
+   "opis": "250 g",
+   "naziv": "Tofu Active Zone 250g"
+  },
+  "roda": {
+   "barkod": "8605028613601",
+   "naziv_u_cenovniku": "TOFU 250G ACTIVE ZONE",
+   "format": "RODA",
+   "pakovanje": 250,
+   "opis": "250 g",
+   "naziv": "Tofu Active Zone 250g"
+  }
+ },
+ "lisnato": {
+  "lidl": {
+   "barkod": "4056489087939",
+   "naziv_u_cenovniku": "Lisnato testo MK20 500g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Lisnato testo 500g"
+  },
+  "maxi": {
+   "barkod": "8600197452242",
+   "naziv_u_cenovniku": "Smrznuto lisnato testo Maxi 500g",
+   "format": "Maxi",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Smrznuto lisnato testo Maxi 500g"
+  },
+  "idea": {
+   "barkod": "8605002353936",
+   "naziv_u_cenovniku": "TESTO LISNATO 500G MINUTE",
+   "format": "IDEA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Testo lisnato Minute 500g"
+  },
+  "roda": {
+   "barkod": "8605002353936",
+   "naziv_u_cenovniku": "TESTO LISNATO 500G MINUTE",
+   "format": "RODA",
+   "pakovanje": 500,
+   "opis": "500 g",
+   "naziv": "Testo lisnato Minute 500g"
+  }
+ },
+ "pomfrit": {
+  "lidl": {
+   "barkod": "4056489109624",
+   "naziv_u_cenovniku": "Pomfrit 9x9 MK10 1kg",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Pomfrit 9x9 1kg"
+  },
+  "maxi": {
+   "barkod": "8600197466423",
+   "naziv_u_cenovniku": "Zamrznuti pomfrit Gustona 1kg",
+   "format": "Maxi",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Zamrznuti pomfrit Gustona 1kg"
+  },
+  "idea": {
+   "barkod": "8710679102470",
+   "naziv_u_cenovniku": "POMFRIT STAR FRITES 1KG FARM FRITES",
+   "format": "IDEA",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Pomfrit Star Frites 1kg"
+  },
+  "roda": {
+   "barkod": "8710679102470",
+   "naziv_u_cenovniku": "POMFRIT STAR FRITES 1KG FARM FRITES",
+   "format": "RODA",
+   "pakovanje": 1000,
+   "opis": "1 kg",
+   "naziv": "Pomfrit Star Frites 1kg"
+  }
+ },
+ "stapici": {
+  "lidl": {
+   "barkod": "4056489304678",
+   "naziv_u_cenovniku": "MSC Pan. riblji štapići 18 kom MK16 450g",
+   "format": "Lidl Srbija KD",
+   "pakovanje": 450,
+   "opis": "450 g",
+   "naziv": "MSC panirani riblji štapići 450g"
+  },
+  "maxi": {
+   "barkod": "8606006081047",
+   "naziv_u_cenovniku": "Smrz.riblji stapici panirani Frikom 300g",
+   "format": "Maxi",
+   "pakovanje": 300,
+   "opis": "300 g",
+   "naziv": "Riblji štapići panirani Frikom 300g"
+  },
+  "idea": {
+   "barkod": "8605028604838",
+   "naziv_u_cenovniku": "RIBLJI ŠTAPIĆI PANIRANI 250G MINUTE",
+   "format": "IDEA",
+   "pakovanje": 250,
+   "opis": "250 g",
+   "naziv": "Riblji štapići panirani Minute 250g"
+  },
+  "roda": {
+   "barkod": "8605028604838",
+   "naziv_u_cenovniku": "RIBLJI ŠTAPIĆI PANIRANI 250G MINUTE",
+   "format": "RODA",
+   "pakovanje": 250,
+   "opis": "250 g",
+   "naziv": "Riblji štapići panirani Minute 250g"
+  }
+ }
+}
