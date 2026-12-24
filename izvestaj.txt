@@ -1,5 +1,5 @@
-lidl: cenovnik spreman (6386 zapisa)
-maxi: cenovnik spreman (59587 zapisa)
-idea: cenovnik spreman (125922 zapisa)
-roda: cenovnik spreman (125922 zapisa)
+lidl: cenovnik spreman (6390 zapisa)
+maxi: cenovnik spreman (59607 zapisa)
+idea: cenovnik spreman (126036 zapisa)
+roda: cenovnik spreman (126036 zapisa)
 Gotovo: 344 cena osveženo, 0 problema.
